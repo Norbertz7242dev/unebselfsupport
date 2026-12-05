@@ -1,0 +1,200 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: rgb(243, 242, 240);
+}
+header{
+  
+    background-color: rgb(90, 114, 106, .7);
+    color: aliceblue;
+    text-align: center;
+    justify-content: center;
+    width: 100%;
+    align-items: center;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    margin-bottom: 16px;
+}
+.header h1{
+    font-size: 32px;
+}
+.nav{
+    border: 1px solid white;
+    border-radius: 10px;
+    padding: 20px;
+
+}
+ul{
+    display: flex;
+    gap: 20px;
+}
+.nav li{
+
+    list-style: none;
+}
+.nav li a{
+    text-decoration: none;
+    color: blue;
+}
+.nav li a:hover,
+.nav li a.active{
+    color: aquamarine;
+}
+.abt{
+    text-align: center;
+    padding: 32px;
+    margin-bottom: 20px;
+}
+.abt h1{
+    font-size: 30px;
+    color: brown;
+}
+.abt li{
+    color: black;
+    line-height: 24px;
+    margin-bottom: 16px;
+}
+.caution{
+    border-radius: 20px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: aliceblue;
+    height: 50vh;
+    background: rgb(195, 178, 178);
+}
+.caution h1{
+    color: brown;
+    font-size: 30px;
+    margin-bottom: 40px;
+    margin-top: 40px;
+}
+.caution ul{
+    display: flex;
+    flex-direction: column;
+    list-style-type: square;
+}
+.caution li{
+    font-size: 24px;
+    list-style-type: square;
+    color: rgb(243, 240, 240);
+}
+article{
+    margin-top: 30px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+article h1 span{
+  color: red;
+}
+article p{
+    line-height: 30px;
+    margin-left: 15px;
+    text-align: left;
+    color: rgb(5, 70, 48);
+}
+footer{
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    color: whitesmoke;
+    text-align: center;
+    background: green;
+}
+.contact h3{
+    color: black;
+    font-size: 40px;
+}
+.contact h4 span{
+    margin-bottom: 16px;
+    color:black;
+    line-height: 16px;
+}
+.copyright{
+    color: brown;
+}
+.form{
+    width: 90%;
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px green;
+    padding: 25px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.form h1{
+    text-align: center;
+    color: green;
+}
+p{
+    text-align: center;
+}
+label{
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+input,select,textarea{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+    border: 1px solid green;border-radius: 8px;
+}
+.option{
+    margin-top: 10px;
+}
+.option input{
+    width: auto;
+}
+button{
+    background-color: rgb(9, 89, 5);
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+
+}
+button:hover{
+    background: brown;
+    color: white;
+}
+.uneb-btn{
+    border-color: green;
+    width: 100%;
+}
+button{
+    background: brown;
+    color: white;
+}
+.table{
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-left: 50px;
+}
+table{
+    border: 1px solid brown;
+    text-align: center;
+    color: black;
+}
+tr{
+    border: none;
+}
+th,td{
+    border: 1px solid brown;
+}
+th{
+
+    background: bisque;
+}
